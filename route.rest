@@ -1,0 +1,16 @@
+# GET http://localhost:8080/employees/
+
+POST http://localhost:8080/employees
+Content-Type:  application/json
+
+{
+    "firstname": "elon",
+    "lastname": "musk"
+}
+
+# DELETE  http://localhost:8080/employees
+# Content-Type:  application/json
+
+# {
+#     "id":3
+# }
